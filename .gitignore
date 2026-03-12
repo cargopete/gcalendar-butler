@@ -1,0 +1,22 @@
+# Build artifacts
+/target/
+debug/
+*.pdb
+
+# Cargo lock for binaries is fine to commit, but can ignore for libs
+# Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+*.secret
+
+# Claude Code
+.claude/

@@ -1,0 +1,9 @@
+[google]
+client_id = "your-client-id.apps.googleusercontent.com"
+client_secret = "your-client-secret"
+
+# List all Google accounts you want to track
+accounts = [
+    "personal@gmail.com",
+    "work@company.com",
+]
