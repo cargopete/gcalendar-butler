@@ -47,7 +47,7 @@ impl CalendarClient {
         let calendar_id = "primary";
 
         let time_min = Utc::now();
-        let time_max = time_min + chrono::Duration::days(90);
+        let time_max = time_min + chrono::Duration::days(7);
 
         let mut count = 0;
         let mut page_token: Option<String> = None;
